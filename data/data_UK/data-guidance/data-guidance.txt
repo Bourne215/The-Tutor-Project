@@ -1,0 +1,47 @@
+National Tutoring Programme
+June 2022
+
+Description
+
+Summary of starts on courses by pupils and school participation in the National Tutoring Programme.
+
+Coverage
+
+The statistics and data cover England (including regional and local authority breakdowns). Starts on Courses by Pupils are given for 2020 to 2021 and 2021 to 2022.
+
+File formats and conventions
+
+All files are in .csv format.
+
+Data files
+
+All data files associated with this releases are listed below with guidance on their content. To download any of these files, please visit our  data catalogue (https://explore-education-statistics.service.gov.uk/data-catalogue/national-tutoring-programme/2022-march).
+
+Data files
+
+NTP Participation Data June 2022
+
+Filename: ntp_school_participation_data_2022-07-19_final.csv
+Geographic levels: Local authority; National; Regional
+Time period: 2022 June
+Content summary: NTP School Participation for England, Regions and Local Authorities in 2021 to 2022, up to June 2022.
+
+Variable names and descriptions for this file are provided below:
+
+Variable name                                       |  Variable description
+--------------------------------------------------  |  ----------------------------------------------------------------
+flag_1_response_rate_50_or_less                     |  Is the response rate 50 percent or less
+flag_2_num_schools_responded_10_or_less             |  Is the number of schools that responded 10 or less
+ntp_pillar                                          |  NTP pillar
+num_schools_responded_edset                         |  Number of Schools That Responded to SLT Questions on Edset
+percent_schools_responded_to_edset                  |  Percentage of schools responding to SLT Questions on Edset
+schools_participating_since_start_of_academic_year  |  Percentage of schools participating since start of academic year
+total_schools                                       |  Total schools
+
+Footnotes:
+
+1. Estimates regarding school participation and starts made on courses by pupils on school-led tuition and NTP in 2021/22 are based on the Educational Setting Status form survey. This survey is not completed by all schools. A 100% participation rate suggests that all responding schools are participating in school led tutoring or NTP, however, this is not necessarily the case for all non-responding schools. We assume that non-responding schools resemble responding schools and do not adjust for non-response bias. Because we have to infer what non-responding schools are doing from responding schools, estimates are uncertain. Local Authority estimates are often derived from small samples and should therefore be treated with caution, particularly when comparing against previous estimates. Please see methodology for more details and flags in data tables.
+2. Figures may not always sum to totals exactly, due to rounding.
+3. When using this data, please see our data tables (by clicking ‘Explore Data’) for the Educational Setting Status Form response rate associated with school led tutoring statistics and the flags on the number of responses and the response rate.
+4. The Department for Education or Randstad do not hold data on the location of tutoring for some pupil starts on tuition partner courses in 2021/22. No adjustment of school participation in the tuition partner pillar has been made to account for this.
+5. Not all schools were eligible for academic mentors in 2020/21. Not all schools are eligible for academic mentors or school led tutoring in 2021/22.

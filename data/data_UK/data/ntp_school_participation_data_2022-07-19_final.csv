@@ -1,0 +1,649 @@
+academic_year,time_identifier,time_period,geographic_level,country_code,country_name,region_code,region_name,old_la_code,la_name,new_la_code,ntp_pillar,schools_participating_since_start_of_academic_year,total_schools,num_schools_responded_edset,percent_schools_responded_to_edset,flag_1_response_rate_50_or_less,flag_2_num_schools_responded_10_or_less
+202122,June,2022,National,E92000001,England,,,,,,Academic mentor,6.6%,21610,-,-,-,-
+202122,June,2022,National,E92000001,England,,,,,,Tuition partner,18.2%,21610,-,-,-,-
+202122,June,2022,National,E92000001,England,,,,,,School led,75.8%,21610,-,-,-,-
+202122,June,2022,National,E92000001,England,,,,,,Total,80.4%,21610,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000004,East Midlands,,,,Academic mentor,5.2%,2047,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000004,East Midlands,,,,Tuition partner,16.7%,2047,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000004,East Midlands,,,,School led,75.8%,2047,673,32.9%,1,0
+202122,June,2022,Regional,E92000001,England,E12000004,East Midlands,,,,Total,79.2%,2047,673,32.9%,1,0
+202122,June,2022,Regional,E92000001,England,E12000006,East of England,,,,Academic mentor,4.8%,2525,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000006,East of England,,,,Tuition partner,17.3%,2525,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000006,East of England,,,,School led,74.0%,2525,862,34.1%,1,0
+202122,June,2022,Regional,E92000001,England,E12000006,East of England,,,,Total,77.8%,2525,862,34.1%,1,0
+202122,June,2022,Regional,E92000001,England,E12000007,London,,,,Academic mentor,7.7%,2518,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000007,London,,,,Tuition partner,23.8%,2518,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000007,London,,,,School led,70.3%,2518,760,30.2%,1,0
+202122,June,2022,Regional,E92000001,England,E12000007,London,,,,Total,76.7%,2518,760,30.2%,1,0
+202122,June,2022,Regional,E92000001,England,E12000001,North East,,,,Academic mentor,12.1%,1120,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000001,North East,,,,Tuition partner,17.6%,1120,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000001,North East,,,,School led,76.1%,1120,291,26.0%,1,0
+202122,June,2022,Regional,E92000001,England,E12000001,North East,,,,Total,82.5%,1120,291,26.0%,1,0
+202122,June,2022,Regional,E92000001,England,E12000002,North West,,,,Academic mentor,8.3%,3132,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000002,North West,,,,Tuition partner,20.5%,3132,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000002,North West,,,,School led,78.7%,3132,884,28.2%,1,0
+202122,June,2022,Regional,E92000001,England,E12000002,North West,,,,Total,83.4%,3132,884,28.2%,1,0
+202122,June,2022,Regional,E92000001,England,E12000008,South East,,,,Academic mentor,3.4%,3340,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000008,South East,,,,Tuition partner,15.7%,3340,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000008,South East,,,,School led,71.7%,3340,1010,30.2%,1,0
+202122,June,2022,Regional,E92000001,England,E12000008,South East,,,,Total,75.5%,3340,1010,30.2%,1,0
+202122,June,2022,Regional,E92000001,England,E12000009,South West,,,,Academic mentor,7.6%,2356,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000009,South West,,,,Tuition partner,13.1%,2356,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000009,South West,,,,School led,76.3%,2356,782,33.2%,1,0
+202122,June,2022,Regional,E92000001,England,E12000009,South West,,,,Total,80.6%,2356,782,33.2%,1,0
+202122,June,2022,Regional,E92000001,England,E12000005,West Midlands,,,,Academic mentor,6.7%,2356,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000005,West Midlands,,,,Tuition partner,20.4%,2356,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000005,West Midlands,,,,School led,78.6%,2356,670,28.4%,1,0
+202122,June,2022,Regional,E92000001,England,E12000005,West Midlands,,,,Total,83.4%,2356,670,28.4%,1,0
+202122,June,2022,Regional,E92000001,England,E12000003,Yorkshire and The Humber,,,,Academic mentor,7.0%,2216,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000003,Yorkshire and The Humber,,,,Tuition partner,18.7%,2216,-,-,-,-
+202122,June,2022,Regional,E92000001,England,E12000003,Yorkshire and The Humber,,,,School led,82.7%,2216,796,35.9%,1,0
+202122,June,2022,Regional,E92000001,England,E12000003,Yorkshire and The Humber,,,,Total,87.1%,2216,796,35.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,301,Barking and Dagenham,E09000002,Academic mentor,10.0%,60,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,301,Barking and Dagenham,E09000002,Tuition partner,25.0%,60,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,301,Barking and Dagenham,E09000002,School led,75.0%,60,24,40.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,301,Barking and Dagenham,E09000002,Total,83.3%,60,24,40.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,302,Barnet,E09000003,Academic mentor,6.3%,126,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,302,Barnet,E09000003,Tuition partner,19.8%,126,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,302,Barnet,E09000003,School led,61.8%,126,34,27.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,302,Barnet,E09000003,Total,73.5%,126,34,27.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,370,Barnsley,E08000016,Academic mentor,8.8%,91,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,370,Barnsley,E08000016,Tuition partner,28.6%,91,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,370,Barnsley,E08000016,School led,80.6%,91,62,68.1%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,370,Barnsley,E08000016,Total,85.5%,91,62,68.1%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,800,Bath and North East Somerset,E06000022,Academic mentor,2.4%,82,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,800,Bath and North East Somerset,E06000022,Tuition partner,22.0%,82,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,800,Bath and North East Somerset,E06000022,School led,78.0%,82,25,30.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,800,Bath and North East Somerset,E06000022,Total,88.0%,82,25,30.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,822,Bedford,E06000055,Academic mentor,5.6%,72,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,822,Bedford,E06000055,Tuition partner,18.1%,72,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,822,Bedford,E06000055,School led,63.4%,72,14,19.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,822,Bedford,E06000055,Total,64.3%,72,14,19.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,303,Bexley,E09000004,Academic mentor,4.8%,83,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,303,Bexley,E09000004,Tuition partner,21.7%,83,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,303,Bexley,E09000004,School led,68.8%,83,32,38.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,303,Bexley,E09000004,Total,75.0%,83,32,38.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,330,Birmingham,E08000025,Academic mentor,11.8%,417,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,330,Birmingham,E08000025,Tuition partner,29.0%,417,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,330,Birmingham,E08000025,School led,79.4%,417,117,28.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,330,Birmingham,E08000025,Total,85.5%,417,117,28.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,889,Blackburn with Darwen,E06000008,Academic mentor,5.6%,72,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,889,Blackburn with Darwen,E06000008,Tuition partner,18.1%,72,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,889,Blackburn with Darwen,E06000008,School led,79.6%,72,49,68.1%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,889,Blackburn with Darwen,E06000008,Total,81.6%,72,49,68.1%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,890,Blackpool,E06000009,Academic mentor,20.5%,44,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,890,Blackpool,E06000009,Tuition partner,20.5%,44,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,890,Blackpool,E06000009,School led,92.3%,44,13,29.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,890,Blackpool,E06000009,Total,92.3%,44,13,29.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,350,Bolton,E08000001,Academic mentor,5.5%,127,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,350,Bolton,E08000001,Tuition partner,21.3%,127,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,350,Bolton,E08000001,School led,91.3%,127,46,36.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,350,Bolton,E08000001,Total,93.5%,127,46,36.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,839,"Bournemouth, Christchurch and Poole",E06000058,Academic mentor,5.9%,101,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,839,"Bournemouth, Christchurch and Poole",E06000058,Tuition partner,18.8%,101,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,839,"Bournemouth, Christchurch and Poole",E06000058,School led,89.4%,101,41,40.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,839,"Bournemouth, Christchurch and Poole",E06000058,Total,90.2%,101,41,40.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,867,Bracknell Forest,E06000036,Academic mentor,0.0%,38,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,867,Bracknell Forest,E06000036,Tuition partner,21.1%,38,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,867,Bracknell Forest,E06000036,School led,92.9%,38,14,36.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,867,Bracknell Forest,E06000036,Total,92.9%,38,14,36.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,380,Bradford,E08000032,Academic mentor,19.8%,202,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,380,Bradford,E08000032,Tuition partner,21.3%,202,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,380,Bradford,E08000032,School led,85.9%,202,53,26.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,380,Bradford,E08000032,Total,96.2%,202,53,26.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,304,Brent,E09000005,Academic mentor,6.0%,84,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,304,Brent,E09000005,Tuition partner,21.4%,84,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,304,Brent,E09000005,School led,64.7%,84,29,34.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,304,Brent,E09000005,Total,65.5%,84,29,34.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,846,Brighton and Hove,E06000043,Academic mentor,11.9%,67,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,846,Brighton and Hove,E06000043,Tuition partner,28.4%,67,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,846,Brighton and Hove,E06000043,School led,25.0%,67,4,6.0%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,846,Brighton and Hove,E06000043,Total,25.0%,67,4,6.0%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,801,"Bristol, City of",E06000023,Academic mentor,14.9%,141,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,801,"Bristol, City of",E06000023,Tuition partner,27.7%,141,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,801,"Bristol, City of",E06000023,School led,84.2%,141,38,27.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,801,"Bristol, City of",E06000023,Total,86.8%,141,38,27.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,305,Bromley,E09000006,Academic mentor,6.0%,100,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,305,Bromley,E09000006,Tuition partner,23.0%,100,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,305,Bromley,E09000006,School led,63.9%,100,36,36.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,305,Bromley,E09000006,Total,75.0%,100,36,36.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,825,Buckinghamshire,E10000002,Academic mentor,3.0%,234,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,825,Buckinghamshire,E10000002,Tuition partner,10.3%,234,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,825,Buckinghamshire,E10000002,School led,68.7%,234,61,26.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,825,Buckinghamshire,E10000002,Total,70.5%,234,61,26.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,351,Bury,E08000002,Academic mentor,4.9%,81,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,351,Bury,E08000002,Tuition partner,21.0%,81,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,351,Bury,E08000002,School led,74.1%,81,12,14.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,351,Bury,E08000002,Total,75.0%,81,12,14.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,381,Calderdale,E08000033,Academic mentor,4.0%,100,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,381,Calderdale,E08000033,Tuition partner,25.0%,100,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,381,Calderdale,E08000033,School led,78.1%,100,32,32.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,381,Calderdale,E08000033,Total,87.5%,100,32,32.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,873,Cambridgeshire,E10000003,Academic mentor,4.2%,259,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,873,Cambridgeshire,E10000003,Tuition partner,23.2%,259,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,873,Cambridgeshire,E10000003,School led,65.7%,259,192,74.1%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,873,Cambridgeshire,E10000003,Total,70.8%,259,192,74.1%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,202,Camden,E09000007,Academic mentor,12.1%,58,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,202,Camden,E09000007,Tuition partner,41.4%,58,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,202,Camden,E09000007,School led,79.7%,58,37,63.8%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,202,Camden,E09000007,Total,89.2%,58,37,63.8%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,823,Central Bedfordshire,E06000056,Academic mentor,2.3%,130,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,823,Central Bedfordshire,E06000056,Tuition partner,10.8%,130,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,823,Central Bedfordshire,E06000056,School led,67.7%,130,33,25.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,823,Central Bedfordshire,E06000056,Total,69.7%,130,33,25.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,895,Cheshire East,E06000049,Academic mentor,4.5%,156,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,895,Cheshire East,E06000049,Tuition partner,16.7%,156,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,895,Cheshire East,E06000049,School led,75.0%,156,53,34.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,895,Cheshire East,E06000049,Total,77.4%,156,53,34.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,896,Cheshire West and Chester,E06000050,Academic mentor,6.8%,161,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,896,Cheshire West and Chester,E06000050,Tuition partner,18.6%,161,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,896,Cheshire West and Chester,E06000050,School led,62.0%,161,58,36.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,896,Cheshire West and Chester,E06000050,Total,72.4%,161,58,36.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,201,City of London,E09000001,Academic mentor,0.0%,1,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,201,City of London,E09000001,Tuition partner,0.0%,1,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,201,City of London,E09000001,School led,,1,0,0.0%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000007,London,201,City of London,E09000001,Total,,1,0,0.0%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,908,Cornwall,E06000052,Academic mentor,8.6%,278,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,908,Cornwall,E06000052,Tuition partner,17.6%,278,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,908,Cornwall,E06000052,School led,82.0%,278,70,25.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,908,Cornwall,E06000052,Total,84.3%,278,70,25.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,840,County Durham,E06000047,Academic mentor,11.8%,254,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,840,County Durham,E06000047,Tuition partner,15.7%,254,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,840,County Durham,E06000047,School led,73.5%,254,55,21.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,840,County Durham,E06000047,Total,78.2%,254,55,21.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,331,Coventry,E08000026,Academic mentor,5.1%,117,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,331,Coventry,E08000026,Tuition partner,31.6%,117,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,331,Coventry,E08000026,School led,61.9%,117,21,17.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,331,Coventry,E08000026,Total,81.0%,117,21,17.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,306,Croydon,E09000008,Academic mentor,5.0%,120,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,306,Croydon,E09000008,Tuition partner,21.7%,120,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,306,Croydon,E09000008,School led,73.1%,120,29,24.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,306,Croydon,E09000008,Total,75.9%,120,29,24.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,909,Cumbria,E10000006,Academic mentor,1.9%,316,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,909,Cumbria,E10000006,Tuition partner,14.2%,316,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,909,Cumbria,E10000006,School led,79.2%,316,74,23.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,909,Cumbria,E10000006,Total,82.4%,316,74,23.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,841,Darlington,E06000005,Academic mentor,15.0%,40,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,841,Darlington,E06000005,Tuition partner,20.0%,40,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,841,Darlington,E06000005,School led,100.0%,40,11,27.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,841,Darlington,E06000005,Total,100.0%,40,11,27.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,831,Derby,E06000015,Academic mentor,6.1%,99,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,831,Derby,E06000015,Tuition partner,16.2%,99,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,831,Derby,E06000015,School led,65.1%,99,35,35.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,831,Derby,E06000015,Total,68.6%,99,35,35.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,830,Derbyshire,E10000007,Academic mentor,4.4%,412,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,830,Derbyshire,E10000007,Tuition partner,17.0%,412,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,830,Derbyshire,E10000007,School led,74.4%,412,99,24.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,830,Derbyshire,E10000007,Total,75.8%,412,99,24.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,878,Devon,E10000008,Academic mentor,6.2%,371,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,878,Devon,E10000008,Tuition partner,8.4%,371,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,878,Devon,E10000008,School led,74.2%,371,126,34.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,878,Devon,E10000008,Total,81.0%,371,126,34.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,371,Doncaster,E08000017,Academic mentor,3.9%,128,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,371,Doncaster,E08000017,Tuition partner,17.2%,128,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,371,Doncaster,E08000017,School led,87.2%,128,47,36.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,371,Doncaster,E08000017,Total,89.4%,128,47,36.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,838,Dorset,E06000059,Academic mentor,3.8%,159,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,838,Dorset,E06000059,Tuition partner,17.6%,159,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,838,Dorset,E06000059,School led,76.4%,159,62,39.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,838,Dorset,E06000059,Total,80.6%,159,62,39.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,332,Dudley,E08000027,Academic mentor,6.6%,106,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,332,Dudley,E08000027,Tuition partner,15.1%,106,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,332,Dudley,E08000027,School led,65.4%,106,20,18.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,332,Dudley,E08000027,Total,65.0%,106,20,18.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,307,Ealing,E09000009,Academic mentor,5.4%,92,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,307,Ealing,E09000009,Tuition partner,22.8%,92,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,307,Ealing,E09000009,School led,69.0%,92,29,31.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,307,Ealing,E09000009,Total,69.0%,92,29,31.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,811,East Riding of Yorkshire,E06000011,Academic mentor,0.7%,145,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,811,East Riding of Yorkshire,E06000011,Tuition partner,11.7%,145,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,811,East Riding of Yorkshire,E06000011,School led,84.3%,145,51,35.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,811,East Riding of Yorkshire,E06000011,Total,84.3%,145,51,35.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,845,East Sussex,E10000011,Academic mentor,4.2%,191,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,845,East Sussex,E10000011,Tuition partner,19.9%,191,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,845,East Sussex,E10000011,School led,70.2%,191,62,32.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,845,East Sussex,E10000011,Total,71.0%,191,62,32.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,308,Enfield,E09000010,Academic mentor,7.3%,96,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,308,Enfield,E09000010,Tuition partner,29.2%,96,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,308,Enfield,E09000010,School led,87.5%,96,24,25.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,308,Enfield,E09000010,Total,91.7%,96,24,25.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,881,Essex,E10000012,Academic mentor,3.6%,556,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,881,Essex,E10000012,Tuition partner,14.2%,556,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,881,Essex,E10000012,School led,76.8%,556,179,32.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,881,Essex,E10000012,Total,78.8%,556,179,32.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,390,Gateshead,E08000037,Academic mentor,10.7%,84,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,390,Gateshead,E08000037,Tuition partner,7.1%,84,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,390,Gateshead,E08000037,School led,63.5%,84,13,15.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,390,Gateshead,E08000037,Total,69.2%,84,13,15.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,916,Gloucestershire,E10000013,Academic mentor,5.7%,300,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,916,Gloucestershire,E10000013,Tuition partner,9.0%,300,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,916,Gloucestershire,E10000013,School led,76.7%,300,102,34.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,916,Gloucestershire,E10000013,Total,77.5%,300,102,34.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,203,Greenwich,E09000011,Academic mentor,3.6%,84,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,203,Greenwich,E09000011,Tuition partner,17.9%,84,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,203,Greenwich,E09000011,School led,75.8%,84,33,39.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,203,Greenwich,E09000011,Total,78.8%,84,33,39.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,204,Hackney,E09000012,Academic mentor,19.0%,79,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,204,Hackney,E09000012,Tuition partner,16.5%,79,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,204,Hackney,E09000012,School led,84.2%,79,19,24.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,204,Hackney,E09000012,Total,89.5%,79,19,24.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,876,Halton,E06000006,Academic mentor,11.3%,62,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,876,Halton,E06000006,Tuition partner,37.1%,62,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,876,Halton,E06000006,School led,73.3%,62,15,24.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,876,Halton,E06000006,Total,80.0%,62,15,24.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,205,Hammersmith and Fulham,E09000013,Academic mentor,7.1%,56,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,205,Hammersmith and Fulham,E09000013,Tuition partner,17.9%,56,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,205,Hammersmith and Fulham,E09000013,School led,68.8%,56,10,17.9%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000007,London,205,Hammersmith and Fulham,E09000013,Total,70.0%,56,10,17.9%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,850,Hampshire,E10000014,Academic mentor,2.8%,529,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,850,Hampshire,E10000014,Tuition partner,11.2%,529,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,850,Hampshire,E10000014,School led,69.6%,529,152,28.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,850,Hampshire,E10000014,Total,72.4%,529,152,28.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,309,Haringey,E09000014,Academic mentor,3.7%,82,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,309,Haringey,E09000014,Tuition partner,20.7%,82,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,309,Haringey,E09000014,School led,76.3%,82,23,28.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,309,Haringey,E09000014,Total,73.9%,82,23,28.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,310,Harrow,E09000015,Academic mentor,3.4%,59,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,310,Harrow,E09000015,Tuition partner,35.6%,59,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,310,Harrow,E09000015,School led,86.4%,59,20,33.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,310,Harrow,E09000015,Total,85.0%,59,20,33.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,805,Hartlepool,E06000001,Academic mentor,18.4%,38,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,805,Hartlepool,E06000001,Tuition partner,26.3%,38,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,805,Hartlepool,E06000001,School led,86.8%,38,12,31.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,805,Hartlepool,E06000001,Total,100.0%,38,12,31.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,311,Havering,E09000016,Academic mentor,11.1%,81,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,311,Havering,E09000016,Tuition partner,23.5%,81,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,311,Havering,E09000016,School led,74.1%,81,27,33.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,311,Havering,E09000016,Total,85.2%,81,27,33.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,884,"Herefordshire, County of",E06000019,Academic mentor,1.0%,99,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,884,"Herefordshire, County of",E06000019,Tuition partner,11.1%,99,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,884,"Herefordshire, County of",E06000019,School led,71.2%,99,33,33.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,884,"Herefordshire, County of",E06000019,Total,72.7%,99,33,33.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,919,Hertfordshire,E10000015,Academic mentor,2.1%,519,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,919,Hertfordshire,E10000015,Tuition partner,15.8%,519,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,919,Hertfordshire,E10000015,School led,76.9%,519,104,20.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,919,Hertfordshire,E10000015,Total,79.8%,519,104,20.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,312,Hillingdon,E09000017,Academic mentor,6.1%,98,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,312,Hillingdon,E09000017,Tuition partner,24.5%,98,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,312,Hillingdon,E09000017,School led,72.2%,98,36,36.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,312,Hillingdon,E09000017,Total,75.0%,98,36,36.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,313,Hounslow,E09000018,Academic mentor,7.8%,77,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,313,Hounslow,E09000018,Tuition partner,19.5%,77,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,313,Hounslow,E09000018,School led,79.3%,77,29,37.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,313,Hounslow,E09000018,Total,86.2%,77,29,37.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,921,Isle of Wight,E06000046,Academic mentor,6.1%,49,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,921,Isle of Wight,E06000046,Tuition partner,6.1%,49,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,921,Isle of Wight,E06000046,School led,81.8%,49,22,44.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,921,Isle of Wight,E06000046,Total,86.4%,49,22,44.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,420,Isles of Scilly,E06000053,Academic mentor,0.0%,1,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,420,Isles of Scilly,E06000053,Tuition partner,0.0%,1,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,420,Isles of Scilly,E06000053,School led,,1,0,0.0%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,420,Isles of Scilly,E06000053,Total,,1,0,0.0%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000007,London,206,Islington,E09000019,Academic mentor,15.4%,65,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,206,Islington,E09000019,Tuition partner,32.3%,65,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,206,Islington,E09000019,School led,66.7%,65,9,13.8%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000007,London,206,Islington,E09000019,Total,77.8%,65,9,13.8%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000007,London,207,Kensington and Chelsea,E09000020,Academic mentor,2.7%,37,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,207,Kensington and Chelsea,E09000020,Tuition partner,18.9%,37,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,207,Kensington and Chelsea,E09000020,School led,55.6%,37,9,24.3%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000007,London,207,Kensington and Chelsea,E09000020,Total,55.6%,37,9,24.3%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,886,Kent,E10000016,Academic mentor,2.9%,592,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,886,Kent,E10000016,Tuition partner,12.7%,592,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,886,Kent,E10000016,School led,77.3%,592,140,23.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,886,Kent,E10000016,Total,80.7%,592,140,23.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,810,"Kingston upon Hull, City of",E06000010,Academic mentor,9.3%,97,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,810,"Kingston upon Hull, City of",E06000010,Tuition partner,14.4%,97,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,810,"Kingston upon Hull, City of",E06000010,School led,85.3%,97,34,35.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,810,"Kingston upon Hull, City of",E06000010,Total,88.2%,97,34,35.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,314,Kingston upon Thames,E09000021,Academic mentor,0.0%,50,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,314,Kingston upon Thames,E09000021,Tuition partner,30.0%,50,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,314,Kingston upon Thames,E09000021,School led,61.1%,50,18,36.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,314,Kingston upon Thames,E09000021,Total,66.7%,50,18,36.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,382,Kirklees,E08000034,Academic mentor,6.7%,180,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,382,Kirklees,E08000034,Tuition partner,12.2%,180,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,382,Kirklees,E08000034,School led,83.4%,180,68,37.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,382,Kirklees,E08000034,Total,86.8%,180,68,37.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,340,Knowsley,E08000011,Academic mentor,27.9%,61,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,340,Knowsley,E08000011,Tuition partner,23.0%,61,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,340,Knowsley,E08000011,School led,83.3%,61,12,19.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,340,Knowsley,E08000011,Total,91.7%,61,12,19.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,208,Lambeth,E09000022,Academic mentor,13.8%,87,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,208,Lambeth,E09000022,Tuition partner,26.4%,87,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,208,Lambeth,E09000022,School led,68.2%,87,22,25.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,208,Lambeth,E09000022,Total,77.3%,87,22,25.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,888,Lancashire,E10000017,Academic mentor,5.8%,604,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,888,Lancashire,E10000017,Tuition partner,21.4%,604,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,888,Lancashire,E10000017,School led,76.5%,604,141,23.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,888,Lancashire,E10000017,Total,82.3%,604,141,23.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,383,Leeds,E08000035,Academic mentor,7.2%,278,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,383,Leeds,E08000035,Tuition partner,23.0%,278,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,383,Leeds,E08000035,School led,80.7%,278,64,23.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,383,Leeds,E08000035,Total,87.5%,278,64,23.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,856,Leicester,E06000016,Academic mentor,19.5%,113,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,856,Leicester,E06000016,Tuition partner,15.0%,113,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,856,Leicester,E06000016,School led,76.0%,113,25,22.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,856,Leicester,E06000016,Total,80.0%,113,25,22.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,855,Leicestershire,E10000018,Academic mentor,2.1%,281,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,855,Leicestershire,E10000018,Tuition partner,10.7%,281,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,855,Leicestershire,E10000018,School led,70.7%,281,86,30.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,855,Leicestershire,E10000018,Total,72.1%,281,86,30.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,209,Lewisham,E09000023,Academic mentor,7.1%,84,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,209,Lewisham,E09000023,Tuition partner,15.5%,84,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,209,Lewisham,E09000023,School led,53.8%,84,13,15.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,209,Lewisham,E09000023,Total,53.8%,84,13,15.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,925,Lincolnshire,E10000019,Academic mentor,3.9%,358,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,925,Lincolnshire,E10000019,Tuition partner,13.1%,358,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,925,Lincolnshire,E10000019,School led,81.8%,358,185,51.7%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,925,Lincolnshire,E10000019,Total,83.8%,358,185,51.7%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,341,Liverpool,E08000012,Academic mentor,11.9%,168,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,341,Liverpool,E08000012,Tuition partner,28.0%,168,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,341,Liverpool,E08000012,School led,73.5%,168,49,29.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,341,Liverpool,E08000012,Total,85.7%,168,49,29.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,821,Luton,E06000032,Academic mentor,12.5%,64,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,821,Luton,E06000032,Tuition partner,18.8%,64,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,821,Luton,E06000032,School led,100.0%,64,25,39.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,821,Luton,E06000032,Total,100.0%,64,25,39.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,352,Manchester,E08000003,Academic mentor,14.3%,182,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,352,Manchester,E08000003,Tuition partner,18.1%,182,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,352,Manchester,E08000003,School led,85.4%,182,41,22.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,352,Manchester,E08000003,Total,92.7%,182,41,22.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,887,Medway,E06000035,Academic mentor,7.9%,101,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,887,Medway,E06000035,Tuition partner,23.8%,101,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,887,Medway,E06000035,School led,91.7%,101,36,35.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,887,Medway,E06000035,Total,94.4%,101,36,35.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,315,Merton,E09000024,Academic mentor,5.3%,57,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,315,Merton,E09000024,Tuition partner,29.8%,57,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,315,Merton,E09000024,School led,83.3%,57,42,73.7%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,315,Merton,E09000024,Total,90.5%,57,42,73.7%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,806,Middlesbrough,E06000002,Academic mentor,12.3%,57,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,806,Middlesbrough,E06000002,Tuition partner,19.3%,57,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,806,Middlesbrough,E06000002,School led,66.7%,57,12,21.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,806,Middlesbrough,E06000002,Total,75.0%,57,12,21.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,826,Milton Keynes,E06000042,Academic mentor,5.4%,111,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,826,Milton Keynes,E06000042,Tuition partner,17.1%,111,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,826,Milton Keynes,E06000042,School led,69.7%,111,47,42.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,826,Milton Keynes,E06000042,Total,76.6%,111,47,42.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,391,Newcastle upon Tyne,E08000021,Academic mentor,17.3%,98,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,391,Newcastle upon Tyne,E08000021,Tuition partner,24.5%,98,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,391,Newcastle upon Tyne,E08000021,School led,88.3%,98,38,38.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,391,Newcastle upon Tyne,E08000021,Total,86.8%,98,38,38.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,316,Newham,E09000025,Academic mentor,12.8%,94,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,316,Newham,E09000025,Tuition partner,33.0%,94,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,316,Newham,E09000025,School led,73.5%,94,35,37.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,316,Newham,E09000025,Total,80.0%,94,35,37.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,926,Norfolk,E10000020,Academic mentor,7.4%,418,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,926,Norfolk,E10000020,Tuition partner,15.6%,418,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,926,Norfolk,E10000020,School led,63.5%,418,123,29.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,926,Norfolk,E10000020,Total,72.4%,418,123,29.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,812,North East Lincolnshire,E06000012,Academic mentor,6.6%,61,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,812,North East Lincolnshire,E06000012,Tuition partner,18.0%,61,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,812,North East Lincolnshire,E06000012,School led,92.9%,61,28,45.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,812,North East Lincolnshire,E06000012,Total,92.9%,61,28,45.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,813,North Lincolnshire,E06000013,Academic mentor,6.3%,79,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,813,North Lincolnshire,E06000013,Tuition partner,17.7%,79,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,813,North Lincolnshire,E06000013,School led,76.8%,79,27,34.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,813,North Lincolnshire,E06000013,Total,85.2%,79,27,34.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,940,North Northamptonshire,E06000061,Academic mentor,4.3%,139,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,940,North Northamptonshire,E06000061,Tuition partner,19.4%,139,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,940,North Northamptonshire,E06000061,School led,75.0%,139,56,40.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,940,North Northamptonshire,E06000061,Total,80.4%,139,56,40.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,802,North Somerset,E06000024,Academic mentor,12.7%,79,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,802,North Somerset,E06000024,Tuition partner,10.1%,79,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,802,North Somerset,E06000024,School led,61.2%,79,23,29.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,802,North Somerset,E06000024,Total,69.6%,79,23,29.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,392,North Tyneside,E08000022,Academic mentor,15.4%,78,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,392,North Tyneside,E08000022,Tuition partner,21.8%,78,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,392,North Tyneside,E08000022,School led,73.3%,78,15,19.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,392,North Tyneside,E08000022,Total,86.7%,78,15,19.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,815,North Yorkshire,E10000023,Academic mentor,4.2%,361,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,815,North Yorkshire,E10000023,Tuition partner,14.4%,361,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,815,North Yorkshire,E10000023,School led,72.6%,361,136,37.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,815,North Yorkshire,E10000023,Total,77.9%,361,136,37.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,929,Northumberland,E06000057,Academic mentor,11.9%,168,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,929,Northumberland,E06000057,Tuition partner,14.9%,168,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,929,Northumberland,E06000057,School led,73.5%,168,36,21.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,929,Northumberland,E06000057,Total,83.3%,168,36,21.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,892,Nottingham,E06000018,Academic mentor,15.2%,105,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,892,Nottingham,E06000018,Tuition partner,28.6%,105,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,892,Nottingham,E06000018,School led,58.9%,105,21,20.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,892,Nottingham,E06000018,Total,76.2%,105,21,20.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,891,Nottinghamshire,E10000024,Academic mentor,4.1%,338,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,891,Nottinghamshire,E10000024,Tuition partner,24.3%,338,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,891,Nottinghamshire,E10000024,School led,86.8%,338,87,25.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,891,Nottinghamshire,E10000024,Total,89.7%,338,87,25.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,353,Oldham,E08000004,Academic mentor,5.7%,106,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,353,Oldham,E08000004,Tuition partner,15.1%,106,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,353,Oldham,E08000004,School led,72.6%,106,31,29.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,353,Oldham,E08000004,Total,80.6%,106,31,29.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,931,Oxfordshire,E10000025,Academic mentor,2.0%,299,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,931,Oxfordshire,E10000025,Tuition partner,15.1%,299,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,931,Oxfordshire,E10000025,School led,68.4%,299,120,40.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,931,Oxfordshire,E10000025,Total,70.0%,299,120,40.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,874,Peterborough,E06000031,Academic mentor,9.0%,78,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,874,Peterborough,E06000031,Tuition partner,21.8%,78,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,874,Peterborough,E06000031,School led,88.5%,78,61,78.2%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,874,Peterborough,E06000031,Total,88.5%,78,61,78.2%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,879,Plymouth,E06000026,Academic mentor,19.8%,96,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,879,Plymouth,E06000026,Tuition partner,16.7%,96,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,879,Plymouth,E06000026,School led,95.3%,96,43,44.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,879,Plymouth,E06000026,Total,97.7%,96,43,44.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,851,Portsmouth,E06000044,Academic mentor,9.8%,61,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,851,Portsmouth,E06000044,Tuition partner,23.0%,61,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,851,Portsmouth,E06000044,School led,65.0%,61,40,65.6%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,851,Portsmouth,E06000044,Total,75.0%,61,40,65.6%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,870,Reading,E06000038,Academic mentor,9.1%,55,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,870,Reading,E06000038,Tuition partner,29.1%,55,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,870,Reading,E06000038,School led,68.3%,55,24,43.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,870,Reading,E06000038,Total,66.7%,55,24,43.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,317,Redbridge,E09000026,Academic mentor,3.8%,79,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,317,Redbridge,E09000026,Tuition partner,17.7%,79,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,317,Redbridge,E09000026,School led,80.0%,79,15,19.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,317,Redbridge,E09000026,Total,80.0%,79,15,19.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,807,Redcar and Cleveland,E06000003,Academic mentor,1.7%,58,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,807,Redcar and Cleveland,E06000003,Tuition partner,8.6%,58,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,807,Redcar and Cleveland,E06000003,School led,68.4%,58,19,32.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,807,Redcar and Cleveland,E06000003,Total,73.7%,58,19,32.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,318,Richmond upon Thames,E09000027,Academic mentor,3.4%,59,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,318,Richmond upon Thames,E09000027,Tuition partner,25.4%,59,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,318,Richmond upon Thames,E09000027,School led,27.8%,59,18,30.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,318,Richmond upon Thames,E09000027,Total,38.9%,59,18,30.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,354,Rochdale,E08000005,Academic mentor,9.2%,87,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,354,Rochdale,E08000005,Tuition partner,25.3%,87,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,354,Rochdale,E08000005,School led,78.6%,87,28,32.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,354,Rochdale,E08000005,Total,78.6%,87,28,32.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,372,Rotherham,E08000018,Academic mentor,5.0%,119,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,372,Rotherham,E08000018,Tuition partner,20.2%,119,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,372,Rotherham,E08000018,School led,89.5%,119,38,31.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,372,Rotherham,E08000018,Total,92.1%,119,38,31.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,857,Rutland,E06000017,Academic mentor,0.0%,21,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,857,Rutland,E06000017,Tuition partner,0.0%,21,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,857,Rutland,E06000017,School led,95.2%,21,7,33.3%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,857,Rutland,E06000017,Total,100.0%,21,7,33.3%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,355,Salford,E08000006,Academic mentor,10.1%,99,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,355,Salford,E08000006,Tuition partner,17.2%,99,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,355,Salford,E08000006,School led,93.7%,99,32,32.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,355,Salford,E08000006,Total,93.8%,99,32,32.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,333,Sandwell,E08000028,Academic mentor,12.3%,122,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,333,Sandwell,E08000028,Tuition partner,27.0%,122,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,333,Sandwell,E08000028,School led,79.5%,122,39,32.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,333,Sandwell,E08000028,Total,89.7%,122,39,32.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,343,Sefton,E08000014,Academic mentor,20.8%,101,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,343,Sefton,E08000014,Tuition partner,21.8%,101,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,343,Sefton,E08000014,School led,71.4%,101,28,27.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,343,Sefton,E08000014,Total,78.6%,101,28,27.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,373,Sheffield,E08000019,Academic mentor,11.4%,175,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,373,Sheffield,E08000019,Tuition partner,18.9%,175,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,373,Sheffield,E08000019,School led,88.0%,175,52,29.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,373,Sheffield,E08000019,Total,92.3%,175,52,29.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,893,Shropshire,E06000051,Academic mentor,3.4%,149,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,893,Shropshire,E06000051,Tuition partner,12.1%,149,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,893,Shropshire,E06000051,School led,72.9%,149,48,32.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,893,Shropshire,E06000051,Total,75.0%,149,48,32.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,871,Slough,E06000039,Academic mentor,2.2%,46,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,871,Slough,E06000039,Tuition partner,28.3%,46,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,871,Slough,E06000039,School led,78.6%,46,14,30.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,871,Slough,E06000039,Total,85.7%,46,14,30.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,334,Solihull,E08000029,Academic mentor,9.8%,82,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,334,Solihull,E08000029,Tuition partner,29.3%,82,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,334,Solihull,E08000029,School led,73.9%,82,23,28.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,334,Solihull,E08000029,Total,87.0%,82,23,28.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,933,Somerset,E10000027,Academic mentor,5.6%,267,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,933,Somerset,E10000027,Tuition partner,9.0%,267,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,933,Somerset,E10000027,School led,71.9%,267,97,36.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,933,Somerset,E10000027,Total,74.2%,267,97,36.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,803,South Gloucestershire,E06000025,Academic mentor,6.9%,116,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,803,South Gloucestershire,E06000025,Tuition partner,8.6%,116,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,803,South Gloucestershire,E06000025,School led,42.9%,116,28,24.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,803,South Gloucestershire,E06000025,Total,53.6%,116,28,24.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,393,South Tyneside,E08000023,Academic mentor,6.9%,58,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,393,South Tyneside,E08000023,Tuition partner,32.8%,58,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,393,South Tyneside,E08000023,School led,66.7%,58,24,41.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,393,South Tyneside,E08000023,Total,75.0%,58,24,41.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,852,Southampton,E06000045,Academic mentor,17.3%,75,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,852,Southampton,E06000045,Tuition partner,17.3%,75,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,852,Southampton,E06000045,School led,56.4%,75,14,18.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,852,Southampton,E06000045,Total,78.6%,75,14,18.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,882,Southend-on-Sea,E06000033,Academic mentor,1.9%,52,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,882,Southend-on-Sea,E06000033,Tuition partner,21.2%,52,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,882,Southend-on-Sea,E06000033,School led,76.2%,52,21,40.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,882,Southend-on-Sea,E06000033,Total,81.0%,52,21,40.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,210,Southwark,E09000028,Academic mentor,10.6%,104,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,210,Southwark,E09000028,Tuition partner,26.0%,104,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,210,Southwark,E09000028,School led,78.9%,104,19,18.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,210,Southwark,E09000028,Total,78.9%,104,19,18.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,342,St. Helens,E08000013,Academic mentor,11.6%,69,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,342,St. Helens,E08000013,Tuition partner,30.4%,69,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,342,St. Helens,E08000013,School led,59.3%,69,27,39.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,342,St. Helens,E08000013,Total,66.7%,69,27,39.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,860,Staffordshire,E10000028,Academic mentor,2.3%,399,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,860,Staffordshire,E10000028,Tuition partner,22.1%,399,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,860,Staffordshire,E10000028,School led,78.6%,399,109,27.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,860,Staffordshire,E10000028,Total,85.3%,399,109,27.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,356,Stockport,E08000007,Academic mentor,9.1%,110,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,356,Stockport,E08000007,Tuition partner,25.5%,110,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,356,Stockport,E08000007,School led,87.3%,110,27,24.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,356,Stockport,E08000007,Total,96.3%,110,27,24.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,808,Stockton-on-Tees,E06000004,Academic mentor,11.5%,78,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,808,Stockton-on-Tees,E06000004,Tuition partner,11.5%,78,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,808,Stockton-on-Tees,E06000004,School led,87.0%,78,23,29.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,808,Stockton-on-Tees,E06000004,Total,87.0%,78,23,29.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,861,Stoke-on-Trent,E06000021,Academic mentor,14.4%,90,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,861,Stoke-on-Trent,E06000021,Tuition partner,22.2%,90,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,861,Stoke-on-Trent,E06000021,School led,83.1%,90,26,28.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,861,Stoke-on-Trent,E06000021,Total,84.6%,90,26,28.9%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,935,Suffolk,E10000029,Academic mentor,5.9%,321,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,935,Suffolk,E10000029,Tuition partner,20.6%,321,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,935,Suffolk,E10000029,School led,78.2%,321,94,29.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,935,Suffolk,E10000029,Total,85.1%,321,94,29.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,394,Sunderland,E08000024,Academic mentor,11.9%,109,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,394,Sunderland,E08000024,Tuition partner,21.1%,109,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,394,Sunderland,E08000024,School led,80.3%,109,33,30.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000001,North East,394,Sunderland,E08000024,Total,84.8%,109,33,30.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,936,Surrey,E10000030,Academic mentor,0.5%,394,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,936,Surrey,E10000030,Tuition partner,19.8%,394,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,936,Surrey,E10000030,School led,68.4%,394,119,30.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,936,Surrey,E10000030,Total,69.7%,394,119,30.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,319,Sutton,E09000029,Academic mentor,0.0%,62,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,319,Sutton,E09000029,Tuition partner,19.4%,62,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,319,Sutton,E09000029,School led,77.7%,62,19,30.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,319,Sutton,E09000029,Total,78.9%,62,19,30.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,866,Swindon,E06000030,Academic mentor,13.8%,87,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,866,Swindon,E06000030,Tuition partner,14.9%,87,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,866,Swindon,E06000030,School led,74.1%,87,29,33.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,866,Swindon,E06000030,Total,75.9%,87,29,33.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,357,Tameside,E08000008,Academic mentor,7.1%,98,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,357,Tameside,E08000008,Tuition partner,18.4%,98,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,357,Tameside,E08000008,School led,92.3%,98,26,26.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,357,Tameside,E08000008,Total,92.3%,98,26,26.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,894,Telford and Wrekin,E06000020,Academic mentor,9.6%,73,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,894,Telford and Wrekin,E06000020,Tuition partner,11.0%,73,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,894,Telford and Wrekin,E06000020,School led,73.9%,73,23,31.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,894,Telford and Wrekin,E06000020,Total,73.9%,73,23,31.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,883,Thurrock,E06000034,Academic mentor,8.9%,56,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,883,Thurrock,E06000034,Tuition partner,30.4%,56,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,883,Thurrock,E06000034,School led,87.5%,56,16,28.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000006,East of England,883,Thurrock,E06000034,Total,87.5%,56,16,28.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,880,Torbay,E06000027,Academic mentor,20.9%,43,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,880,Torbay,E06000027,Tuition partner,11.6%,43,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,880,Torbay,E06000027,School led,74.2%,43,10,23.3%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,880,Torbay,E06000027,Total,80.0%,43,10,23.3%,1,1
+202122,June,2022,Local authority,E92000001,England,E12000007,London,211,Tower Hamlets,E09000030,Academic mentor,12.1%,91,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,211,Tower Hamlets,E09000030,Tuition partner,22.0%,91,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,211,Tower Hamlets,E09000030,School led,62.9%,91,22,24.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,211,Tower Hamlets,E09000030,Total,72.7%,91,22,24.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,358,Trafford,E08000009,Academic mentor,1.1%,92,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,358,Trafford,E08000009,Tuition partner,16.3%,92,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,358,Trafford,E08000009,School led,73.1%,92,26,28.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,358,Trafford,E08000009,Total,76.9%,92,26,28.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,384,Wakefield,E08000036,Academic mentor,2.9%,138,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,384,Wakefield,E08000036,Tuition partner,27.5%,138,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,384,Wakefield,E08000036,School led,85.0%,138,80,58.0%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,384,Wakefield,E08000036,Total,87.5%,138,80,58.0%,0,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,335,Walsall,E08000030,Academic mentor,9.6%,114,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,335,Walsall,E08000030,Tuition partner,14.0%,114,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,335,Walsall,E08000030,School led,95.8%,114,24,21.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,335,Walsall,E08000030,Total,100.0%,114,24,21.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,320,Waltham Forest,E09000031,Academic mentor,13.3%,75,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,320,Waltham Forest,E09000031,Tuition partner,25.3%,75,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,320,Waltham Forest,E09000031,School led,72.2%,75,18,24.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,320,Waltham Forest,E09000031,Total,77.8%,75,18,24.0%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,212,Wandsworth,E09000032,Academic mentor,9.6%,83,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,212,Wandsworth,E09000032,Tuition partner,19.3%,83,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,212,Wandsworth,E09000032,School led,54.2%,83,17,20.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,212,Wandsworth,E09000032,Total,52.9%,83,17,20.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,877,Warrington,E06000007,Academic mentor,11.5%,87,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,877,Warrington,E06000007,Tuition partner,29.9%,87,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,877,Warrington,E06000007,School led,86.7%,87,30,34.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,877,Warrington,E06000007,Total,90.0%,87,30,34.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,937,Warwickshire,E10000031,Academic mentor,2.5%,242,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,937,Warwickshire,E10000031,Tuition partner,15.3%,242,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,937,Warwickshire,E10000031,School led,87.9%,242,68,28.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,937,Warwickshire,E10000031,Total,89.7%,242,68,28.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,869,West Berkshire,E06000037,Academic mentor,0.0%,81,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,869,West Berkshire,E06000037,Tuition partner,17.3%,81,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,869,West Berkshire,E06000037,School led,81.6%,81,23,28.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,869,West Berkshire,E06000037,Total,82.6%,81,23,28.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,941,West Northamptonshire,E06000062,Academic mentor,2.2%,181,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,941,West Northamptonshire,E06000062,Tuition partner,12.2%,181,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,941,West Northamptonshire,E06000062,School led,68.7%,181,72,39.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000004,East Midlands,941,West Northamptonshire,E06000062,Total,70.8%,181,72,39.8%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,938,West Sussex,E10000032,Academic mentor,2.5%,284,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,938,West Sussex,E10000032,Tuition partner,14.4%,284,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,938,West Sussex,E10000032,School led,71.4%,284,80,28.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,938,West Sussex,E10000032,Total,77.5%,284,80,28.2%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,213,Westminster,E09000033,Academic mentor,5.5%,55,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,213,Westminster,E09000033,Tuition partner,30.9%,55,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000007,London,213,Westminster,E09000033,School led,61.5%,55,13,23.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000007,London,213,Westminster,E09000033,Total,76.9%,55,13,23.6%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,359,Wigan,E08000010,Academic mentor,4.7%,127,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,359,Wigan,E08000010,Tuition partner,20.5%,127,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,359,Wigan,E08000010,School led,87.2%,127,39,30.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,359,Wigan,E08000010,Total,87.2%,127,39,30.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,865,Wiltshire,E06000054,Academic mentor,2.6%,235,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,865,Wiltshire,E06000054,Tuition partner,9.4%,235,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,865,Wiltshire,E06000054,School led,81.8%,235,88,37.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000009,South West,865,Wiltshire,E06000054,Total,83.0%,235,88,37.4%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,868,Windsor and Maidenhead,E06000040,Academic mentor,1.6%,64,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,868,Windsor and Maidenhead,E06000040,Tuition partner,12.5%,64,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,868,Windsor and Maidenhead,E06000040,School led,76.6%,64,19,29.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,868,Windsor and Maidenhead,E06000040,Total,78.9%,64,19,29.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,344,Wirral,E08000015,Academic mentor,17.2%,122,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,344,Wirral,E08000015,Tuition partner,15.6%,122,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,344,Wirral,E08000015,School led,77.8%,122,27,22.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000002,North West,344,Wirral,E08000015,Total,81.5%,122,27,22.1%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,872,Wokingham,E06000041,Academic mentor,0.0%,69,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,872,Wokingham,E06000041,Tuition partner,18.8%,69,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,872,Wokingham,E06000041,School led,92.0%,69,19,27.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000008,South East,872,Wokingham,E06000041,Total,94.7%,69,19,27.5%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,336,Wolverhampton,E08000031,Academic mentor,7.8%,103,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,336,Wolverhampton,E08000031,Tuition partner,17.5%,103,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,336,Wolverhampton,E08000031,School led,87.1%,103,25,24.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,336,Wolverhampton,E08000031,Total,88.0%,103,25,24.3%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,885,Worcestershire,E10000034,Academic mentor,5.3%,243,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,885,Worcestershire,E10000034,Tuition partner,13.6%,243,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,885,Worcestershire,E10000034,School led,77.7%,243,94,38.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000005,West Midlands,885,Worcestershire,E10000034,Total,79.8%,243,94,38.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,816,York,E06000014,Academic mentor,3.2%,62,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,816,York,E06000014,Tuition partner,14.5%,62,-,-,-,-
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,816,York,E06000014,School led,95.8%,62,24,38.7%,1,0
+202122,June,2022,Local authority,E92000001,England,E12000003,Yorkshire and The Humber,816,York,E06000014,Total,95.8%,62,24,38.7%,1,0
